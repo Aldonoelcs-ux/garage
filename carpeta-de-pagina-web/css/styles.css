@@ -1,0 +1,527 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alien+Block&family=Arimo:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=Oswald:wght@200..700&display=swap');
+body {
+   font-family: "arimo" sans-serif;
+background: #000000;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #434343, #000000); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+header { 
+    text-align: center;
+    background-color: rgb(67, 67, 67);
+    h1 {
+        color: #F25C05;
+    }
+
+}
+
+.navegacion-paginas {
+    
+    text-align: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    
+    ul {
+        border-radius: 15px;
+        background: #16222A;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #3A6073, #16222A);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #3A6073, #16222A); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    list-style: none;
+        display: flex;
+        gap: 200px;
+}
+    a {
+        color: aliceblue;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+    :hover {
+    color: #F25C05;
+}
+}
+
+h2 {
+    color: #ffffff;
+background: #fe8c00;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #f83600, #fe8c00);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #f83600, #fe8c00); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+p {
+    color: #ffffff;
+}
+.Restauracion-estetica {
+        margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: #1c2026;
+    padding: 28px;
+    text-align: center;
+    h3 {
+        font-size: 25px;
+        color: #fb9820;
+    }
+    
+}
+
+.optimizacion-electrica {
+
+    border-radius: 10px;
+        background-color: #1c2026;
+    padding: 28px;
+    text-align: center;
+    h3 {
+        font-size: 25px;
+        color: #fb9820;
+    }
+    
+}
+.tegnologia {
+    h2 {
+        text-align: center;
+    }
+background-color: #1c2026;
+    img {
+        display: block;
+        height: auto;
+        width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+figcaption {
+    color: #ffffff;
+    text-align: center;
+}
+footer {
+        background-repeat: no-repeat;
+
+     max-width: 100%;    
+    height: auto;      
+    max-height: 200px;
+    padding: 29px ;
+background: #16222A;
+    padding: 0px;
+    gap: 0px;
+}
+
+
+
+/* IMAGENES */
+
+
+.s1000rr-img {
+    
+
+
+  background: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+}
+.ducatiimg {
+
+      background: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+.yamahar1 {
+
+      background: #000000;
+  color: #fff;
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+
+.r1300gs-img {
+          background: #000000;
+  color: #fff;
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+.ktm1290-img {
+          background: #000000;
+  color: #fff;
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+
+.chopperr {
+          background: #000000;
+  color: #fff;
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+
+.mt09-img {
+          background: #000000;
+  color: #fff;
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+
+.hyper-img {
+          background: #000000;
+  color: #fff;
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+
+.electrica-img {
+          background: #000000;
+  color: #fff;
+  padding: 60px 40px 100px 40px; /* Más padding abajo por el corte */
+  
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+
+
+
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+
+
+    width: 100%;
+        max-width: 650px;
+    margin: auto;
+    height: auto;
+    display: block;
+}
+/* IMAGENES */
+
+
+h2 {
+    text-align: center;
+    font-size: 50px;
+}
+
+.s1000rr {
+    background-color: #16222A;
+    p {
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+
+.ducati {
+        background-color: #16222A;
+    p {
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+
+.yamaha {
+        background-color: #16222A;
+    p { 
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+
+.r1300gs {
+            background-color: #16222A;
+    p { 
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+.ktm1290 {
+        h3 {
+            text-align: center;
+            font-size: 3rem;
+    }
+    
+            background-color: #16222A;
+    p { 
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+.nueva-era {
+    p {
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+.tarjeta-electrica {
+    h3 {
+            text-align: center;
+            font-size: 3rem;
+    }
+    
+            background-color: #16222A;
+    p { 
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+
+}
+.modelos-naked {
+    p {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+}
+
+.tarjeta-mt09 {
+        h3 {
+            text-align: center;
+            font-size: 3rem;
+    }
+    
+            background-color: #16222A;
+    p { 
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+.tarjeta-hypermotard-950 {
+            h3 {
+            text-align: center;
+            font-size: 3rem;
+    }
+    
+            background-color: #16222A;
+    p { 
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+.crusieres-modernas {
+    p {
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+.breakout-117 {
+                h3 {
+            text-align: center;
+            font-size: 3rem;
+    }
+    
+            background-color: #16222A;
+    p { 
+        font-size: 30px;
+        color: #ffffff;
+    }
+
+    ul {
+        list-style: none;
+
+    }
+    strong {
+        color: #F25C05;
+    }
+    color: #ffffff;
+}
+
+footer {
+    ul {
+        list-style: none;
+    }
+    a {
+        color: #fff;
+    }
+}
